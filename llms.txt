@@ -1,0 +1,13 @@
+# Badger Tech Solutions
+
+> Johannesburg-based tech company run by Tshidiso Mokomela. Two offerings: websites for local businesses, and the Saved Drivers SDK for e-hailing platforms.
+
+## Websites for local businesses
+- [Websites for small businesses](https://badgertechsolutions.com/websites/): phone-friendly websites for plumbers, electricians, builders, cleaners, solar installers and other local trades in Johannesburg, Pretoria, Centurion and Gauteng. R300 a month, no setup fee; includes hosting, SSL, own web address and small edits. Customers see a preview before paying.
+
+## Saved Drivers SDK
+- [Saved Drivers](https://badgertechsolutions.com/): licensed SDK that helps e-hailing platforms keep repeat rides on-platform with consent-based driver saving, filtered in-app chat and escrow-held fares.
+
+## Contact
+- Email: tshidiso@badgertechsolutions.com
+- Phone / WhatsApp: +27 62 263 2860
