@@ -80,6 +80,8 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .pricecard .n{font-family:var(--display);font-weight:800;font-size:clamp(2.2rem,5vw,3rem);letter-spacing:-.03em;color:var(--accent);font-variant-numeric:tabular-nums}
 .pricecard .n small{font-size:.4em;color:var(--muted);letter-spacing:0;font-weight:700}
 .pricecard .l{color:var(--muted);font-size:.92rem}
+.pricecard .alt{margin-top:.75rem;padding-top:.8rem;border-top:1px solid var(--line);color:var(--muted);font-size:.92rem}
+.pricecard .alt b{color:var(--ink);font-family:var(--display);font-size:1.15rem;font-weight:800;letter-spacing:-.01em}
 .pricecard .actions{margin-top:1rem;display:flex;flex-wrap:wrap;gap:.6rem}
 @media (max-width:560px){.navlink{display:none}}
 
@@ -265,14 +267,21 @@ footer{border-top:1px solid var(--line);padding-block:2rem;color:var(--muted)}
      "name": "Gauteng"
     }
    ],
-   "priceRange": "R300 per month",
-   "makesOffer": {
+   "priceRange": "R300 per month or R1,200 once-off",
+   "makesOffer": [{
     "@type": "Offer",
     "name": "Small business website",
     "price": "300",
     "priceCurrency": "ZAR",
     "description": "Website design, hosting, SSL, own web address and small edits, billed monthly. No setup fee."
-   }
+   },
+   {
+    "@type": "Offer",
+    "name": "Small business website (once-off)",
+    "price": "1200",
+    "priceCurrency": "ZAR",
+    "description": "Once-off website build for businesses that have their own domain and hosting. Files handed over and help with uploading. No monthly fee."
+   }]
   },
   {
    "@type": "FAQPage",
@@ -290,7 +299,7 @@ footer{border-top:1px solid var(--line);padding-block:2rem;color:var(--muted)}
      "name": "Do I pay before I see my website?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No. You see a preview of your website first. You only start paying R300 a month once you have said yes and the site is live."
+      "text": "No. You see a preview of your website first. You only pay once you have said yes: R300 a month once the site is live, or R1,200 once-off if you host it yourself."
      }
     },
     {
@@ -337,7 +346,7 @@ footer{border-top:1px solid var(--line);padding-block:2rem;color:var(--muted)}
         <a class="btn btn-primary" href="https://wa.me/27622632860?text=Hi%20Tshidiso%2C%20I%27d%20like%20a%20website%20for%20my%20business.">WhatsApp 062 263 2860</a>
         <a class="btn btn-ghost" href="mailto:tshidiso@badgertechsolutions.com?subject=A%20website%20for%20my%20business">Email us</a>
       </div>
-      <p class="fineprint">R300 a month · No setup fee · You see your site before you pay anything</p>
+      <p class="fineprint">R300 a month or R1,200 once-off · No setup fee · You see your site before you pay anything</p>
     </div>
   </section>
 
@@ -388,9 +397,10 @@ footer{border-top:1px solid var(--line);padding-block:2rem;color:var(--muted)}
         </ul>
       </div>
       <div class="pricecard">
-        <div class="eyebrow">One simple price</div>
+        <div class="eyebrow">Two simple options</div>
         <span class="n">R300 <small>/ month</small></span>
         <span class="l">No setup fee. Hosting, security, your web address and small edits included.</span>
+        <span class="alt"><b>Or R1,200 once-off.</b> Already have your own hosting, or don't want a monthly fee? Pay once, the site is yours and I help you put it live.</span>
         <div class="actions">
           <a class="btn btn-primary" href="https://wa.me/27622632860?text=Hi%20Tshidiso%2C%20I%27d%20like%20a%20website%20for%20my%20business.">WhatsApp me</a>
           <a class="btn btn-ghost" href="mailto:tshidiso@badgertechsolutions.com?subject=A%20website%20for%20my%20business">Email me</a>
@@ -407,8 +417,9 @@ footer{border-top:1px solid var(--line);padding-block:2rem;color:var(--muted)}
       </div>
       <div class="faq">
         <details open><summary>I got an email with a preview of my website. Is this legit?</summary><p>Yes. I look for local businesses that don't have a website yet (or have one on a free builder) and build them a preview from the details they've already published. There's no catch and nothing to pay unless you decide you want it. If you'd rather not hear from me, reply "no thanks" and I'll delete the preview and your details.</p></details>
-        <details><summary>Do I pay before I see my website?</summary><p>No. You see a preview first. You only start paying R300 a month once you've said yes and the site is live.</p></details>
+        <details><summary>Do I pay before I see my website?</summary><p>No. You see a preview first. You only pay once you've said yes: R300 a month once the site is live, or R1,200 once-off if you host it yourself.</p></details>
         <details><summary>What does R300 a month include?</summary><p>Building the site, hosting, security (SSL), your own web address and small changes whenever you need them. There's no setup fee.</p></details>
+        <details><summary>I already have hosting. Can I just pay once?</summary><p>Yes. For R1,200 once-off I build the site, hand over the finished files and help you or your hosting company put them live. There's no monthly fee. If you want changes later, I quote them per job.</p></details>
         <details><summary>Can I keep the web address I already have?</summary><p>Yes. If you already own a web address, we can point it to your new site.</p></details>
       </div>
     </div>
