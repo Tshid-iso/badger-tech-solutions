@@ -85,6 +85,8 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .pricecard .n{font-family:var(--display);font-weight:800;font-size:clamp(2.2rem,5vw,3rem);letter-spacing:-.03em;color:var(--accent);font-variant-numeric:tabular-nums}
 .pricecard .n small{font-size:.4em;color:var(--muted);letter-spacing:0;font-weight:700}
 .pricecard .l{color:var(--muted);font-size:.92rem}
+.pricecard .alt{margin-top:.75rem;padding-top:.8rem;border-top:1px solid var(--line);color:var(--muted);font-size:.92rem}
+.pricecard .alt b{color:var(--ink);font-family:var(--display);font-size:1.15rem;font-weight:800;letter-spacing:-.01em}
 .pricecard .actions{margin-top:1rem;display:flex;flex-wrap:wrap;gap:.6rem}
 @media (max-width:560px){.navlink{display:none}}
 
@@ -232,7 +234,16 @@ footer{border-top:1px solid var(--line);padding-block:2rem;color:var(--muted)}
    "name": "Websites for local businesses",
    "url": "https://badgertechsolutions.com/websites/",
    "price": "300",
-   "priceCurrency": "ZAR"
+   "priceCurrency": "ZAR",
+   "description": "Monthly: design, hosting, SSL and small edits"
+  },
+  {
+   "@type": "Offer",
+   "name": "Websites for local businesses (once-off)",
+   "url": "https://badgertechsolutions.com/websites/",
+   "price": "1200",
+   "priceCurrency": "ZAR",
+   "description": "Once-off build for businesses with their own hosting"
   }
  ]
 }
@@ -303,9 +314,10 @@ footer{border-top:1px solid var(--line);padding-block:2rem;color:var(--muted)}
         </ul>
       </div>
       <div class="pricecard">
-        <div class="eyebrow">One simple price</div>
+        <div class="eyebrow">Two simple options</div>
         <span class="n">R300 <small>/ month</small></span>
         <span class="l">No setup fee. Hosting, upkeep and small edits included.</span>
+        <span class="alt"><b>Or R1,200 once-off.</b> Already have your own hosting, or don't want a monthly fee? Pay once, the site is yours and we help you put it live.</span>
         <div class="actions">
           <a class="btn btn-primary" href="mailto:tshidiso@badgertechsolutions.com?subject=A%20website%20for%20my%20business">Email us</a>
           <a class="btn btn-ghost" href="https://wa.me/27622632860?text=Hi%20Badger%20Tech%2C%20I%27d%20like%20a%20website%20for%20my%20business.">WhatsApp 062 263 2860</a>
